@@ -273,11 +273,38 @@ section.bg-azul .etiqueta { color: var(--terracota); }
   pointer-events: none;
 }
 
+/* 1. Aseguramos que el contenido esté por encima del carrusel */
 .hero-content {
   position: relative;
-  z-index: 2;
+  z-index: 10; /* Un número alto para que nada lo tape */
   padding: 0 60px 72px;
   max-width: 900px;
+}
+
+/* 2. Restauramos los colores originales del texto */
+.hero h1 { 
+  color: var(--arena-clara) !important; /* El blanco/arena del inicio */
+  margin-bottom: 20px; 
+}
+
+.hero-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-style: italic;
+  color: var(--arena) !important; /* El color arena suave */
+  opacity: 0.85;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.hero-kicker {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--terracota) !important; /* El naranja/tierra del inicio */
+  font-weight: 500;
+  margin-bottom: 20px;
+  display: block;
 }
 
 /* ── CARDS DE VIAJE ── */
