@@ -233,41 +233,51 @@ section.bg-azul .etiqueta { color: var(--terracota); }
 }
 .btn-outline-dark:hover { background: var(--azul); color: var(--arena-clara); }
 
-.hero {
-    position: relative;
-    /* Aquí definimos el azul de fondo que quieres que se mantenga */
-    background-color: #1a2a40; 
-    overflow: hidden;
+/* ── HERO BG (Contenedor) ── */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--azul); /* Mantiene el color base azul detrás */
 }
 
+/* ── SLIDES INDIVIDUALES ── */
 .hero-bg .slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-size: cover;
-    background-position: center;
-    
-    /* ESTO ES LO IMPORTANTE */
-    background-color: #1a2a40; /* El mismo azul de la web */
-    background-blend-mode: multiply; /* Mezcla la foto con el azul */
-    
-    opacity: 0;
-    animation: HeroFade 15s infinite;
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 30%; /* Mantenemos tu encuadre original */
+  opacity: 0; /* Empiezan invisibles para la animación */
+  animation: HeroFade 15s infinite;
 }
 
-/* El resto de la animación se mantiene igual */
+/* Control de tiempos para 3 imágenes */
 .hero-bg .slide:nth-child(1) { animation-delay: 0s; }
 .hero-bg .slide:nth-child(2) { animation-delay: 5s; }
 .hero-bg .slide:nth-child(3) { animation-delay: 10s; }
 
 @keyframes HeroFade {
-    0% { opacity: 0; }
-    10% { opacity: 0.7; } /* No le des 1 de opacidad, déjalo en 0.7 para que se vea el fondo azul */
-    33% { opacity: 0.7; }
-    43% { opacity: 0; }
-    100% { opacity: 0; }
+  0% { opacity: 0; }
+  10% { opacity: 0.45; } /* Tu opacidad original del 45% */
+  33% { opacity: 0.45; }
+  43% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ── EL RESTO DE TU CSS SE MANTIENE IGUAL ── */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1; /* Encima de las imágenes, debajo del texto */
+  background: linear-gradient(to bottom, rgba(26,46,74,0.2) 0%, var(--azul) 90%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 60px 72px;
+  max-width: 900px;
 }
 
 /* ── CARDS DE VIAJE ── */
