@@ -234,6 +234,16 @@ section.bg-azul .etiqueta { color: var(--terracota); }
 }
 .btn-outline-dark:hover { background: var(--azul); color: var(--arena-clara); }
 
+.btn-descarga {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--terracota);
+  text-decoration: none;
+  border-bottom: 1px solid var(--terracota);
+  padding-bottom: 2px;
+}
+
 /* ── HERO BG (Contenedor) ── */
 .hero-bg {
   position: absolute;
