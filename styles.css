@@ -61,6 +61,7 @@ nav.light {
 }
 
 nav.light .nav-logo { color: var(--azul); }
+nav.light .nav-links a { color: var(--azul); }
 
 .nav-links {
   display: flex;
