@@ -92,33 +92,48 @@ diario de viaje.</p>
     <h2>Muchos destinos, <em>una manera de viajar</em></h2>
     <p style="max-width:580px;">Cada viaje tiene su hilo narrativo, sus expertos, su ritmo. Todos con el sello VAIVÉN: grupo pequeño, gran conversación.</p>
     <div class="viajes-home">
-      <a href="viajes.html#espana" class="viaje-card">
-          <img src="espanamarruecos.jpg" alt="Galileo" style="width:100%;display:block;margin-top:3px;filter:grayscale(15%);">
-          <div class="viaje-card-body">
+
+      <div class="viaje-card">
+        <a href="viajes.html#espana">
+        <img src="espanamarruecos.jpg" alt="España y Marruecos" style="width:100%;display:block;filter:grayscale(15%);">
+        <div class="viaje-card-body">
           <p class="viaje-pais">España · Marruecos</p>
           <h3>Las tres culturas</h3>
           <p>De la convivencia en el siglo XIII al exilio de judíos y musulmanes en Marruecos.</p>
-          <a href="programa-espana.pdf" download class="btn-descarga">Descargar programa →</a>
+          <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
+            <span class="ver-mas">Ver programa →</span>
+            <span class="btn-descarga" onclick="event.preventDefault();event.stopPropagation();window.open('programa-espana.pdf')">Descargar PDF →</span>
+          </div>
         </div>
-      </a>
-      <a href="viajes.html#brasil" class="viaje-card">
-          <img src="Bahiainicio.jpg" alt="Galileo" style="width:100%;display:block;margin-top:3px;filter:grayscale(15%);">
-          <div class="viaje-card-body">
-          <p class="viaje-pais">Brasil · Bahia</p>
-          <h3>La memoria viva de África</h3>
-          <p> Salvador, primera capital de Brasil, la ciudad más africana de América del Sur.</p>
-         <a href="programa-bahia.pdf" download class="btn-descarga">Descargar programa →</a>
-        </div>
-      </a>
-       <a href="viajes.html#italia" class="viaje-card">
-          <img src="florencia.jpg" alt="Galileo" style="width:100%;display:block;margin-top:3px;filter:grayscale(15%);">
-          <div class="viaje-card-body">
+    </a>
+
+<a href="viajes.html#brasil" class="viaje-card">
+  <img src="Bahiainicio.jpg" alt="Brasil Bahia">
+  <div class="viaje-card-body">
+    <p class="viaje-pais">Brasil · Bahia</p>
+    <h3>La memoria viva de África</h3>
+    <p>Salvador, primera capital de Brasil, la ciudad más africana de América del Sur.</p>
+    <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
+      <span class="ver-mas">Ver programa →</span>
+      <span class="btn-descarga" onclick="event.preventDefault();event.stopPropagation();window.open('programa-bahia.pdf')">Descargar PDF →</span>
+    </div>
+  </div>
+</a>
+
+      <div class="viaje-card">
+        <a href="viajes.html#italia">
+          <img src="florencia.jpg" alt="Italia" style="width:100%;display:block;filter:grayscale(15%);">
+        </a>
+        <div class="viaje-card-body">
           <p class="viaje-pais">Italia</p>
           <h3>La Ruta del Humanismo</h3>
           <p>De Roma a Florencia, tras los pasos de Michelangelo, Maquiavelo y Galileo.</p>
-          <span class="ver-mas">PROXIMAMENTE →</span>
+          <div style="margin-top:16px;">
+            <span class="ver-mas">PRÓXIMAMENTE →</span>
+          </div>
         </div>
-      </a>
+      </div>
+
     </div>
   </div>
 </section>
