@@ -41,27 +41,31 @@
         <span class="etiqueta">Formulario</span>
         <h2>Escribinos</h2>
 
-        <form data-ajax>
+        <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contacto">
+          <p style="display:none;">
+            <label>No completar: <input name="bot-field"></label>
+          </p>
           <div class="form-grid">
             <div class="form-group">
               <label>Nombre</label>
-              <input type="text" placeholder="Tu nombre" required>
+              <input type="text" name="nombre" placeholder="Tu nombre" required>
             </div>
             <div class="form-group">
               <label>Apellido</label>
-              <input type="text" placeholder="Tu apellido" required>
+              <input type="text" name="apellido" placeholder="Tu apellido" required>
             </div>
             <div class="form-group">
               <label>Email</label>
-              <input type="email" placeholder="tu@email.com" required>
+              <input type="email" name="email" placeholder="tu@email.com" required>
             </div>
             <div class="form-group">
               <label>Teléfono</label>
-              <input type="tel" placeholder="+54 11 ...">
+              <input type="tel" name="telefono" placeholder="+54 11 ...">
             </div>
             <div class="form-group form-full">
               <label>¿Qué viaje te interesa?</label>
-              <select>
+              <select name="viaje">
                 <option value="">Seleccioná un destino</option>
                 <option>España &amp; Marruecos</option>
                 <option>Italia</option>
@@ -71,7 +75,7 @@
             </div>
             <div class="form-group form-full">
               <label>Mensaje</label>
-              <textarea placeholder="Contanos cómo te enteraste de VAIVÉN, qué te interesa del viaje, o cualquier pregunta que tengas..."></textarea>
+              <textarea name="mensaje" placeholder="Contanos cómo te enteraste de VAIVÉN, qué te interesa del viaje, o cualquier pregunta que tengas..."></textarea>
             </div>
           </div>
           <div style="margin-top:32px;">
@@ -117,8 +121,9 @@
     <span class="etiqueta">Newsletter</span>
     <h2>Recibí novedades <em>de VAIVÉN</em></h2>
     <p style="max-width:520px;">Nuevos viajes, lecturas recomendadas, historias de los destinos. Sin spam. Podés darte de baja cuando quieras.</p>
-    <form class="newsletter-row" style="margin-top:32px;">
-      <input type="email" placeholder="tu@email.com" required>
+    <form name="newsletter" method="POST" data-netlify="true" class="newsletter-row" style="margin-top:32px;">
+      <input type="hidden" name="form-name" value="newsletter">
+      <input type="email" name="email" placeholder="tu@email.com" required>
       <button type="submit">Suscribirse</button>
     </form>
   </div>
@@ -160,3 +165,6 @@
     <span>© 2026 VAIVÉN — Viajes Culturales</span>
     <span>vaivencultural.com</span>
   </div>
+</footer>
+</body>
+</html>
