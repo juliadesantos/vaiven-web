@@ -3,7 +3,7 @@
   const nav = document.querySelector('nav');
   const toggle = document.querySelector('.nav-toggle');
   const mobile = document.querySelector('.nav-mobile');
-  const isLight = nav && nav.classList.contains('nav-light-page');
+ const isLight = document.body.classList.contains('nav-light-page');
 
   // Scroll behaviour
   function onScroll() {
