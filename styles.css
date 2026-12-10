@@ -794,3 +794,17 @@ footer {
   color: #e8e0d0;
   border-bottom-color: #c9a96e;
 }
+/* ── SELECTOR DE IDIOMA (ES | EN) ── */
+.nav-lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+.nav-lang .lang-actual { color: var(--terracota); }
+.nav-lang .lang-sep { color: rgba(232,220,200,0.35); letter-spacing: 0; }
+nav.light .nav-lang .lang-sep { color: var(--gris); }
+.nav-mobile .nav-lang { font-size: 13px; }
+.nav-mobile .nav-lang a { border-bottom: none; padding-bottom: 0; }

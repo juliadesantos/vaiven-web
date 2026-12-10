@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VAIVÉN — Cultural Travel</title>
+  <meta name="description" content="Cultural travels for curious minds. Portugal, Brazil, Italy, Spain. Buenos Aires.">
+  <link rel="icon" type="image/png" href="../logo.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<body class="nav-light-page">
+<nav>
+  <a href="index.html" class="nav-logo" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+    <img src="../ICONOcrema.png" alt="" style="height:48px;width:auto;display:block;">
+    <span>VAIVÉN</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="programa.html">Trips</a></li>
+    <li><a href="grupos.html">Groups</a></li>
+    <li><a href="atlas.html">Atlas</a></li>
+    <li><a href="nosotros.html">About Us</a></li>
+    <li><a href="contacto.html">Contact</a></li>
+    <li class="nav-lang"><a href="../contacto.html" hreflang="es" lang="es">ES</a><span class="lang-sep">|</span><span class="lang-actual">EN</span></li>
+  </ul>
+  <div class="nav-toggle"><span></span><span></span><span></span></div>
+</nav>
+<div class="nav-mobile">
+  <a href="index.html">Home</a>
+  <a href="programa.html">Trips</a>
+  <a href="grupos.html">Groups</a>
+  <a href="atlas.html">Atlas</a>
+  <a href="nosotros.html">About Us</a>
+  <a href="contacto.html">Contact</a>
+  <div class="nav-lang"><a href="../contacto.html" hreflang="es" lang="es">ES</a><span class="lang-sep">|</span><span class="lang-actual">EN</span></div>
+</div>
+
+<section style="background:var(--azul);padding:80px 0 64px;">
+  <div class="container-narrow">
+    <span class="etiqueta">Contact</span>
+    <h2 style="color:var(--arena-clara);">Let's talk <em>about your next journey</em></h2>
+    <p style="color:#7090b0;max-width:520px;">Fill out the form and we'll get back to you shortly.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:3fr 2fr;gap:80px;align-items:start;">
+      <div>
+        <span class="etiqueta">Form</span>
+        <h2>Write to us</h2>
+
+        <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contacto">
+          <p style="display:none;">
+            <label>Do not fill: <input name="bot-field"></label>
+          </p>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>First name</label>
+              <input type="text" name="nombre" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label>Last name</label>
+              <input type="text" name="apellido" placeholder="Your last name" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="you@email.com" required>
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" name="telefono" placeholder="+54 11 ...">
+            </div>
+            <div class="form-group form-full">
+              <label>Which journey interests you?</label>
+              <select name="viaje">
+                <option value="">Select a destination</option>
+                <option>Portugal</option>
+                <option>Brazil</option>
+                <option>Italy</option>
+                <option>Spain</option>
+              </select>
+            </div>
+            <div class="form-group form-full">
+              <label>Message</label>
+              <textarea name="mensaje" placeholder="Tell us how you heard about VAIVÉN, what draws you to the journey, or any questions you have…"></textarea>
+            </div>
+          </div>
+          <div style="margin-top:32px;">
+            <button type="submit" class="btn btn-terracota">Send inquiry</button>
+          </div>
+        </form>
+        <div class="form-success">
+          <strong>Thank you for writing to us!</strong><br>
+          We'll get back to you within 48 hours with all the details about the journey.
+        </div>
+      </div>
+
+      <div>
+        <div style="background:var(--azul);padding:40px;margin-bottom:3px;">
+          <h3 style="color:var(--arena-clara);font-size:22px;margin-bottom:20px;">Contact details</h3>
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div>
+              <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracota);font-weight:500;margin-bottom:6px;">Email</p>
+              <p style="color:#8090a4;margin:0;font-size:14px;">vaiven.institute@gmail.com</p>
+            </div>
+            <div>
+              <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracota);font-weight:500;margin-bottom:6px;">Instagram</p>
+              <p style="color:#8090a4;margin:0;font-size:14px;">@vaiven.cultural</p>
+            </div>
+            <div>
+              <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracota);font-weight:500;margin-bottom:6px;">Website</p>
+              <p style="color:#8090a4;margin:0;font-size:14px;">vaivencultural.com</p>
+            </div>
+            <div>
+              <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracota);font-weight:500;margin-bottom:6px;">Based in</p>
+              <p style="color:#8090a4;margin:0;font-size:14px;">Buenos Aires, Argentina</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+  <div>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+      <img src="../ICONOcrema.png" alt="" style="height:32px;width:auto;display:block;">
+      <span class="footer-marca" style="margin-bottom:0;">VAIVÉN</span>
+    </div>
+    <p class="footer-desc">Cultural travels for curious minds<br><br>Buenos Aires, Argentina</p>
+  </div>
+    <div class="footer-col">
+      <h5>Navigation</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programa.html">2027 Trips</a></li>
+        <li><a href="grupos.html">Groups</a></li>
+        <li><a href="atlas.html">Atlas</a></li>
+        <li><a href="nosotros.html">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Travels</h5>
+      <ul>
+        <li><a href="programa.html#portugal">Portugal</a></li>
+        <li><a href="programa.html#brasil">Brazil</a></li>
+        <li><a href="programa.html#italia">Italy</a></li>
+        <li><a href="programa.html#espana">Spain</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="contacto.html">Write to us</a></li>
+        <li><a href="https://instagram.com/vaiven.cultural" target="_blank">@vaiven.cultural</a></li>
+        <li><a href="mailto:vaiven.institute@gmail.com">vaiven.institute@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© VAIVÉN — Cultural Travel</span>
+    <span>vaivencultural.com</span>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>
