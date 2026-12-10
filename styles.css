@@ -337,6 +337,12 @@ section.bg-azul .etiqueta { color: var(--terracota); }
   opacity: 0.75;
 }
 
+/* Hueco para la foto cuando aún no hay imagen */
+.viaje-card-img-vacia {
+  width: 100%;
+  height: 420px;
+}
+
 .viaje-card:hover img {
   transform: scale(1.04);
   opacity: 0.6;
@@ -395,7 +401,7 @@ section.bg-azul .etiqueta { color: var(--terracota); }
 /* ── GRID VIAJES (home) ── */
 .viajes-home {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 2px;
   margin-top: 56px;
 }
@@ -729,6 +735,10 @@ footer {
 }
 
 /* ── RESPONSIVE ── */
+@media (max-width: 1200px) {
+  .viajes-home { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 900px) {
   .container, .container-narrow { padding: 0 32px; }
   nav { padding: 0 32px; }
