@@ -35,19 +35,67 @@
   <div class="nav-lang"><span class="lang-actual">ES</span><span class="lang-sep">|</span><a href="en/atlas.html" hreflang="en" lang="en">EN</a></div>
 </div>
 
-<section class="page-hero">
-  <div class="container-narrow">
+<!-- DIBUJOS DEL VIAJE -->
+<section class="dibujos">
+  <div class="atlas-titulo">
     <span class="etiqueta">El viaje después del viaje</span>
     <h2>El <em>Atlas</em> VAIVÉN</h2>
   </div>
+  <div class="carrusel carrusel-dibujos" data-carrusel>
+    <div class="carrusel-pista" tabindex="0">
+      <figure class="dibujo">
+        <img src="dibujos-atlas/bouza_joaquin-verde.jpg" alt="Bouza, Porto" draggable="false">
+        <figcaption>Bouza, Porto<span class="dibujo-autor">Dibujo de Joaquín Verde</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/pabellon-portugal_amparo-balboa.jpg" alt="Pabellón de Portugal, Lisboa" draggable="false">
+        <figcaption>Pabellón de Portugal, Lisboa<span class="dibujo-autor">Foto de Amparo Balboa</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/porto-retratos_marco-rampulla.jpg" alt="Retratos en Porto" draggable="false">
+        <figcaption>Retratos en Porto<span class="dibujo-autor">Dibujo de Marco Rampulla</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/capela-almas_amparo-balboa.jpg" alt="Capela das Almas, Porto" draggable="false">
+        <figcaption>Capela das Almas, Porto<span class="dibujo-autor">Foto de Amparo Balboa</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/calle-porto_marco-rampulla.jpg" alt="Una calle de Porto" draggable="false">
+        <figcaption>Una calle de Porto<span class="dibujo-autor">Dibujo de Marco Rampulla</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/piscina-mares_amparo-balboa.jpg" alt="Piscina das Marés, Leça da Palmeira" draggable="false">
+        <figcaption>Piscina das Marés, Leça da Palmeira<span class="dibujo-autor">Foto de Amparo Balboa</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/sede-edp_joaquin-verde.jpg" alt="Sede EDP, Porto" draggable="false">
+        <figcaption>Sede EDP, Porto<span class="dibujo-autor">Dibujo de Joaquín Verde</span></figcaption>
+      </figure>
+      <figure class="dibujo">
+        <img src="dibujos-atlas/techo-madera_amparo-balboa.jpg" alt="Portugal" draggable="false">
+        <figcaption>Portugal<span class="dibujo-autor">Foto de Amparo Balboa</span></figcaption>
+      </figure>
+    </div>
+    <div class="carrusel-puntos">
+      <button type="button" aria-label="Bouza, Porto"></button>
+      <button type="button" aria-label="Pabellón de Portugal, Lisboa"></button>
+      <button type="button" aria-label="Retratos en Porto"></button>
+      <button type="button" aria-label="Capela das Almas, Porto"></button>
+      <button type="button" aria-label="Una calle de Porto"></button>
+      <button type="button" aria-label="Piscina das Marés, Leça da Palmeira"></button>
+      <button type="button" aria-label="Sede EDP, Porto"></button>
+      <button type="button" aria-label="Portugal"></button>
+    </div>
+  </div>
 </section>
+
 
 <section>
   <div class="container">
     <div style="max-width:720px;">
       <div>
         <span class="etiqueta">STORYTELLING</span>
-        <h2>Un viaje de <br><em>ida y vuelta</em></h2>
+        <h2 class="una-linea">Un viaje de <em>ida y vuelta</em></h2>
         <p> Para los que ya han viajado a un destino o para los que van por primera vez. Porque viajar es un vaivén de experiencias que maduran con el tiempo y sólo después lo entendemos.</p>
         <p>Por eso te acompañamos en la ida, pero también en la vuelta.</p>
         <p>Tu crónica empieza por una emoción: una mirada, un sonido, un sabor. Para entrever, por el
@@ -59,24 +107,6 @@ ojo de una cerradura, cómo era la vida en otro tiempo y en otro lugar.</p>
     </div>
   </div>
 </section>
-
-<!-- GALERÍA -->
-<section class="bg-arena">
-  <div class="container">
-    <span class="etiqueta">Destinos</span>
-    <h2>Imágenes que <em>invitan a preguntar</em></h2>
-    <div class="galeria-grid">
-    <img src="Cachoeira_Javier Escudero.jpeg" alt="Galileo">
-    <img src="Florencia_Simone Pellegrini.jpg" alt="Galileo">
-    <img src="Segovia.jpg" alt="Galileo">
-    <img src="Marruecos_Meor.Mohamad.jpg" alt="Galileo">
-  </div>
-</section>
-
-<div id="lightbox" class="lightbox">
-  <span class="lightbox-close">&times;</span>
-  <img src="" alt="">
-</div>
 
 <section class="bg-terracota">
   <div class="container-narrow">
@@ -137,5 +167,6 @@ ojo de una cerradura, cómo era la vida en otro tiempo y en otro lugar.</p>
     </a>
   </div>
 </footer>
+<script src="carrusel.js"></script>
 </body>
 </html>

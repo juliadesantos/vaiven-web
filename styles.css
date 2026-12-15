@@ -1,9 +1,10 @@
 /* ═══════════════════════════════════════════════════════════
    VAIVÉN — rediseño minimalista / brutalista
-   Paleta y tipografías según brief-rediseno-claude-code.md
+   Paleta según brief-rediseno-claude-code.md; títulos en General Sans, textos en Inter Tight
    ═══════════════════════════════════════════════════════════ */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700;800&family=Instrument+Serif&family=Libre+Franklin:wght@800;900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=general-sans@500,600,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap');
 
 :root {
   --fondo:      #F7F5F0;   /* fondo general */
@@ -19,8 +20,10 @@
   --gris:       #5A564E;   /* texto secundario sobre fondo claro */
 
   --linea:      1.5px solid var(--tinta);
+  /* títulos en General Sans; textos, menú y botones en Inter Tight */
   --sans:       'Inter Tight', system-ui, sans-serif;
-  --serif:      'Instrument Serif', Georgia, serif;
+  --serif:      var(--sans);
+  --titulos:    'General Sans', 'Inter Tight', system-ui, sans-serif;
   --pad:        32px;
 }
 
@@ -100,9 +103,9 @@ nav {
 .nav-links .nav-lang a { font-size: 15px; font-weight: 500; }
 
 /* ── TIPOGRAFÍA ──────────────────────────────────────── */
-h1, h2, h3, h4 {
-  font-family: var(--sans);
-  font-weight: 800;
+h1, h2, h3, h4, .panel .panel-pais {
+  font-family: var(--titulos);
+  font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 0.92;
   color: inherit;
@@ -181,7 +184,9 @@ section.bg-arena { background: var(--fondo); }
 .cita {
   font-family: var(--serif);
   font-style: normal;
-  font-size: clamp(30px, 3.4vw, 48px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-size: clamp(22px, 2.2vw, 30px);
   line-height: 1.1;
   color: var(--azul);
   margin: 40px 0;
@@ -227,6 +232,8 @@ section.bg-arena { background: var(--fondo); }
 /* ── HERO DE PÁGINAS INTERNAS ────────────────────────── */
 .page-hero { padding: 72px 0 56px; border-top: none; }
 .page-hero h2 {
+  font-family: var(--titulos);
+  font-weight: 500;
   font-size: clamp(64px, 10vw, 160px);
   line-height: 0.85;
   letter-spacing: -0.05em;
@@ -288,7 +295,7 @@ section.bg-arena { background: var(--fondo); }
   margin: 16px 0 28px -0.04em;
   white-space: nowrap;
 }
-.hero-video h1 { font-size: clamp(28px, 3vw, 44px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.hero-video h1 { font-size: clamp(28px, 3vw, 44px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
 .hero-video .btn-terracota { background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
 .hero-video .btn-terracota:hover { background: transparent; color: var(--fondo); }
 .hero-video .btn-outline-dark { color: var(--fondo); border-color: var(--fondo); }
@@ -304,8 +311,8 @@ section.bg-arena { background: var(--fondo); }
 .home-hero .btn-outline-dark:hover { background: var(--fondo); color: var(--azul); }
 .home-hero .hero-kicker { font-size: 20px; text-transform: none; letter-spacing: 0; font-weight: 500; margin: 0; }
 .wordmark {
-  font-family: 'Libre Franklin', var(--sans);   /* grotesca estilo MoMA */
-  font-weight: 800;
+  font-family: var(--titulos);
+  font-weight: 500;
   font-size: 17vw;
   text-transform: capitalize;
   line-height: 0.8;
@@ -397,8 +404,9 @@ section.bg-arena { background: var(--fondo); }
 .pilar { padding: 28px 28px 0; border-left: var(--linea); }
 .pilar:first-child { padding-left: 0; border-left: none; }
 .pilar-num {
+  font-family: var(--titulos);
   font-size: 80px;
-  font-weight: 800;
+  font-weight: 500;
   line-height: 1;
   letter-spacing: -0.05em;
   color: var(--azul);
@@ -431,8 +439,9 @@ section.bg-arena { background: var(--fondo); }
 }
 .viaje-fila:hover { background: var(--hover); }
 .viaje-fila .viaje-pais {
+  font-family: var(--titulos);
   font-size: 34px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1;
   margin: 0;
@@ -491,7 +500,7 @@ section.bg-arena { background: var(--fondo); }
 .panel-texto { display: flex; flex-direction: column; gap: 16px; }
 .panel .panel-pais {
   font-size: clamp(64px, 9vw, 150px);
-  font-weight: 800;
+  font-weight: 500;
   letter-spacing: -0.05em;
   line-height: 0.85;
   margin: 0 0 8px;
@@ -500,7 +509,7 @@ section.bg-arena { background: var(--fondo); }
 .panel-pais a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
 /* el país es el link: se estira para que todo el panel sea clickeable */
 .panel-pais a::after { content: ''; position: absolute; inset: 0; }
-.panel h3 { font-size: clamp(24px, 2.4vw, 34px); margin: 0; }
+.panel h3 { font-size: clamp(24px, 2.4vw, 34px); font-weight: 500; margin: 0; }
 .panel .panel-fecha { font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 4px; }
 .panel p { font-size: 20px; max-width: 520px; margin: 0; }
 .panel .accion { position: relative; z-index: 1; margin-top: 8px; }
@@ -527,6 +536,57 @@ section.bg-arena { background: var(--fondo); }
 }
 .carrusel-puntos button[aria-current="true"] { background: var(--resaltado); transform: scale(1.3); }
 
+/* ── CARRUSEL DE DIBUJOS (Atlas) ────────────────────── */
+/* va pegado debajo del título de la página */
+section.dibujos { padding: 0; border-top: none; position: relative; }
+.carrusel-dibujos { margin-top: 0; border-top: none; }
+/* el título de la página va escrito encima de los dibujos */
+.atlas-titulo {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 2;
+  padding: 40px var(--pad) 0;
+  pointer-events: none;
+}
+.atlas-titulo h2 {
+  font-family: var(--titulos);
+  font-weight: 500;
+  font-size: clamp(64px, 10vw, 160px);
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: var(--azul);
+  margin: 0;
+}
+.carrusel-dibujos .dibujo { padding-top: 120px; }
+.carrusel-dibujos .dibujo img { height: min(70vh, 640px); }
+@media (max-width: 900px) {
+  .carrusel-dibujos .dibujo { padding-top: 110px; }
+  .carrusel-dibujos .dibujo img { height: 46vh; }
+}
+.dibujo {
+  flex: 0 0 70%;
+  scroll-snap-align: start;
+  background: #FFFFFF;
+  margin: 0;
+  padding: 32px 32px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.dibujo + .dibujo { border-left: var(--linea); }
+.dibujo img {
+  width: 100%;
+  height: min(62vh, 560px);
+  object-fit: contain;
+  display: block;
+  -webkit-user-drag: none;
+}
+.dibujo figcaption { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 16px; }
+.dibujo-autor { display: block; margin-top: 4px; font-size: 15px; font-weight: 500; text-transform: none; letter-spacing: 0; color: var(--gris); }
+@media (max-width: 900px) {
+  .dibujo { flex-basis: 88%; padding: 16px 16px 12px; }
+  .dibujo img { height: 46vh; }
+}
+
 /* ── CIFRAS ──────────────────────────────────────────── */
 .stats-row {
   display: grid;
@@ -536,7 +596,7 @@ section.bg-arena { background: var(--fondo); }
 }
 .stat { padding: 36px var(--pad); display: flex; flex-direction: column; gap: 6px; }
 .stat + .stat { border-left: var(--linea); }
-.stat-num { font-size: clamp(64px, 7vw, 96px); font-weight: 800; line-height: 0.9; letter-spacing: -0.05em; }
+.stat-num { font-family: var(--titulos); font-size: clamp(64px, 7vw, 96px); font-weight: 500; line-height: 0.9; letter-spacing: -0.05em; }
 .stat-label { font-size: 17px; font-weight: 500; }
 
 /* ── CIERRE AZUL (CTA) + PIE ─────────────────────────── */
@@ -555,6 +615,7 @@ section.bg-terracota .container-narrow {
   gap: 24px 48px;
 }
 section.bg-terracota h2 {
+  font-weight: 500;
   font-size: clamp(56px, 7vw, 112px) !important;
   line-height: 0.88;
   letter-spacing: -0.05em;
@@ -617,7 +678,7 @@ footer {
 /* ── PÁGINA VIAJES ───────────────────────────────────── */
 .viaje-detalle h2 { margin-bottom: 28px; }
 .viaje-detalle .viaje-fecha { font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin: -12px 0 24px; }
-.viaje-detalle h2 em { display: block; color: var(--azul); font-size: 0.7em; margin-top: 8px; }
+.viaje-detalle h2 em { display: block; color: var(--azul); font-size: 0.7em; margin-top: 8px; font-weight: 500; }
 .viaje-detalle img { height: 520px; object-fit: cover; }
 
 /* ── GALERÍA ─────────────────────────────────────────── */
@@ -754,3 +815,6 @@ footer {
   .viaje-fila h3, .viaje-fila p, .viaje-fila .accion { grid-column: 1; }
   .footer-top { grid-template-columns: 1fr; }
 }
+
+/* título que no se corta en pantallas grandes */
+@media (min-width: 901px) { .una-linea { white-space: nowrap; } }
