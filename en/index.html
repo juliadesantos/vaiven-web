@@ -37,13 +37,10 @@
 
 <!-- PORTADA: fotos de fondo (después, video) -->
 <header class="hero-video">
-  <div class="hero-fondo" aria-hidden="true">
-    <div class="hero-foto" style="background-image:url('../portada/foto-1.jpg')"></div>
-    <div class="hero-foto" style="background-image:url('../portada/foto-2.jpg')"></div>
-    <div class="hero-foto" style="background-image:url('../portada/foto-3.jpg')"></div>
-    <div class="hero-foto" style="background-image:url('../portada/foto-4.jpg')"></div>
-    <div class="hero-foto" style="background-image:url('../portada/foto-5.jpg')"></div>
-    <div class="hero-foto" style="background-image:url('../portada/foto-6.jpg')"></div>
+  <div class="hero-fondo" aria-hidden="true" data-carpeta="../portada-videos/" data-videos="lisboa.mp4,telas.mp4,grupo.mp4,1.mp4,espana.mp4,archivo.mp4,porto-2.mp4,2.mp4,museo.mp4,marruecos.mp4,personas.mp4,porto-1.mp4">
+    <img class="hero-poster" src="../portada-videos/inicio.jpg" alt="">
+    <video muted playsinline preload="auto"></video>
+    <video muted playsinline preload="none"></video>
   </div>
   <div class="hero-contenido">
     <span class="hero-kicker">Cultural travels &amp; events</span>
@@ -209,6 +206,7 @@
 </footer>
 <script src="../nav.js"></script>
 <script src="../carrusel.js"></script>
+<script src="../portada-videos.js"></script>
 <footer class="footer-contacto">
   <div class="footer-inner">
     <p class="footer-texto">Want to learn more about our trips?</p>

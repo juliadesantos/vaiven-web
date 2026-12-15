@@ -956,3 +956,17 @@ input, textarea, select { cursor: text; }
   /* Atlas: el título ocupa dos líneas, así que el dibujo empieza más abajo */
   .carrusel-dibujos .dibujo { padding-top: 170px; }
 }
+
+/* ── PORTADA CON VIDEOS ─────────────────────────────── */
+/* imagen fija de base (se ve mientras carga el primer video, o si hay animaciones reducidas) */
+.hero-fondo .hero-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-fondo[data-videos] video {
+  animation: none;
+  opacity: 0;
+  transform: scale(1);
+  transition: opacity 1.2s ease, transform 0s 1.3s;   /* al irse, vuelve al tamaño normal sin que se note */
+}
+.hero-fondo[data-videos] video.visible { opacity: 1; transform: scale(1.06); transition: opacity 1.2s ease, transform 8s linear; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-fondo[data-videos] video { display: none; }
+}
