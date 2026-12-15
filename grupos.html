@@ -23,9 +23,9 @@
     <li><a href="contacto.html">Contacto</a></li>
     <li class="nav-lang"><span class="lang-actual">ES</span><span class="lang-sep">|</span><a href="en/grupos.html" hreflang="en" lang="en">EN</a></li>
   </ul>
-  <div class="nav-toggle"><span></span><span></span><span></span></div>
+  <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span></span><span></span><span></span></button>
 </nav>
-<div class="nav-mobile">
+<div class="nav-mobile" id="menu-movil">
   <a href="index.html">Inicio</a>
   <a href="programa.html">Viajes</a>
   <a href="grupos.html">Grupos</a>
@@ -35,13 +35,23 @@
   <div class="nav-lang"><span class="lang-actual">ES</span><span class="lang-sep">|</span><a href="en/grupos.html" hreflang="en" lang="en">EN</a></div>
 </div>
 
-<!-- HERO -->
-<section class="page-hero">
-  <div class="container-narrow">
+<!-- PORTADA DE GRUPOS: fotos que se funden con zoom, como en la portada -->
+<header class="hero-video hero-grupos">
+  <div class="hero-fondo" aria-hidden="true">
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-5.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-2.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-7.jpg');background-position:center 55%"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-3.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-6.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-8.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-1.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('grupos-web/grupo-4.jpg')"></div>
+  </div>
+  <div class="hero-contenido">
     <span class="etiqueta">Grupos</span>
     <h2>Viajes a Medida</h2>
   </div>
-</section>
+</header>
 
 <!-- GRUPOS -->
 <section>
@@ -63,19 +73,6 @@
   <div class="stat"><span class="stat-num">5.000</span><span class="stat-label">Viajeros acompañados</span></div>
   <div class="stat"><span class="stat-num">15</span><span class="stat-label">Personas por grupo</span></div>
 </div>
-
-<!-- GRUPOS QUE YA VIAJARON -->
-<section class="bg-arena">
-  <div class="container">
-    <span class="etiqueta">Grupos que ya viajaron</span>
-    <div class="grupos-fotos">
-      <!-- Una figura por grupo. Para la foto, reemplazar el div vacío por <img src="..." alt="..."> -->
-      <figure>
-        <div class="foto-vacia"></div>
-      </figure>
-    </div>
-  </div>
-</section>
 
 <!-- CTA -->
 <section class="bg-terracota">

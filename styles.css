@@ -25,13 +25,14 @@
   --serif:      var(--sans);
   --titulos:    'General Sans', 'Inter Tight', system-ui, sans-serif;
   --pad:        32px;
+  --avion:      url('cursor-avion.svg') 6 7, auto;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
 body {
-  cursor: url('cursor-avion.svg') 6 7, auto;   /* cursor de avión; la punta es la nariz */
+  cursor: var(--avion);   /* cursor de avión; la punta es la nariz */
   font-family: var(--sans);
   background: var(--fondo);
   color: var(--tinta);
@@ -87,8 +88,46 @@ nav {
 .nav-links a:hover,
 .nav-links a.active { border-bottom-color: var(--tinta); }
 
-/* El menú queda siempre visible: sin hamburguesa */
-.nav-toggle, .nav-mobile { display: none !important; }
+/* Menú hamburguesa: solo en celular (ver abajo) */
+.nav-toggle, .nav-mobile { display: none; }
+.nav-toggle {
+  width: 44px; height: 44px;
+  padding: 0;
+  background: none;
+  border: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+.nav-toggle span { display: block; width: 26px; height: 2px; background: var(--tinta); transition: transform 0.25s, opacity 0.2s; }
+.nav-toggle.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+.nav-mobile {
+  position: fixed;
+  left: 0; right: 0;
+  top: var(--alto-nav, 66px);
+  bottom: 0;
+  z-index: 99;
+  background: var(--fondo);
+  padding: 16px var(--pad) 40px;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.nav-mobile a {
+  font-family: var(--titulos);
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--tinta);
+  text-decoration: none;
+  padding: 12px 0;
+  border-bottom: var(--linea);
+}
+.nav-mobile a.active { color: var(--azul); }
+.nav-mobile .nav-lang { margin-top: 24px; font-size: 18px; }
+.nav-mobile .nav-lang a { font-family: var(--sans); font-size: 18px; border: none; padding: 0; letter-spacing: 0; }
 
 /* Selector de idioma ES | EN */
 .nav-lang {
@@ -201,7 +240,7 @@ section.bg-arena { background: var(--fondo); }
   padding: 14px 28px;
   border-radius: 999px;
   text-decoration: none;
-  cursor: pointer;
+  cursor: url('cursor-avion.svg') 6 7, pointer;
   border: 1.5px solid transparent;
   transition: background 0.2s, color 0.2s;
 }
@@ -225,7 +264,7 @@ section.bg-arena { background: var(--fondo); }
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 4px;
-  cursor: pointer;
+  cursor: url('cursor-avion.svg') 6 7, pointer;
 }
 .btn-descarga:hover { color: var(--azul); }
 
@@ -460,7 +499,7 @@ section.bg-arena { background: var(--fondo); }
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
-  cursor: grab;
+  cursor: var(--avion);
   outline: none;
 }
 .carrusel-pista::-webkit-scrollbar { display: none; }
@@ -531,7 +570,7 @@ section.bg-arena { background: var(--fondo); }
   border-radius: 999px;
   border: 1.5px solid var(--tinta);
   background: var(--fondo);
-  cursor: pointer;
+  cursor: url('cursor-avion.svg') 6 7, pointer;
   padding: 0;
 }
 .carrusel-puntos button[aria-current="true"] { background: var(--resaltado); transform: scale(1.3); }
@@ -620,6 +659,15 @@ section.dibujos { padding: 0; border-top: none; position: relative; }
   .testimonios-grid { grid-template-columns: 1fr; gap: 16px; }
   .testimonio { padding: 22px 24px; }
 }
+
+/* ── CARRUSEL DE GRUPOS (fotos, mismo estilo que el Atlas) ── */
+/* va pegado debajo del título de la página */
+section.grupos-viajaron { padding: 0; border-top: none; }
+.grupos-viajaron .carrusel-fotos { margin-top: 0; }
+.carrusel-fotos .dibujo { padding-top: 32px; }
+/* en Grupos el título va en azul encima de la foto, igual que en el Atlas */
+.grupos-viajaron .atlas-titulo { padding: 64px calc(var(--pad) + 28px) 0; }
+.carrusel-fotos .dibujo img { object-fit: cover; object-position: center 78%; }  /* recorta más cielo que gente */
 
 /* ── CIFRAS ──────────────────────────────────────────── */
 .stats-row {
@@ -729,7 +777,7 @@ footer {
   object-fit: cover;
   display: block;
   margin: 0 !important;
-  cursor: pointer;
+  cursor: url('cursor-avion.svg') 6 7, pointer;
 }
 .galeria-grid img + img { border-left: var(--linea); }
 
@@ -744,7 +792,7 @@ footer {
 }
 .lightbox.open { display: flex; }
 .lightbox img { max-width: 90vw; max-height: 90vh; object-fit: contain; }
-.lightbox-close { position: absolute; top: 24px; right: 32px; font-size: 40px; color: var(--fondo); cursor: pointer; line-height: 1; }
+.lightbox-close { position: absolute; top: 24px; right: 32px; font-size: 40px; color: var(--fondo); cursor: url('cursor-avion.svg') 6 7, pointer; line-height: 1; }
 
 /* ── GRUPOS ──────────────────────────────────────────── */
 .grupos-fotos {
@@ -815,9 +863,12 @@ footer {
 
 @media (max-width: 900px) {
   :root { --pad: 20px; }
-  nav { position: static; }
-  .nav-links { gap: 8px 20px; }
-  .nav-links a { font-size: 16px; }
+  /* celular: arriba solo logo + hamburguesa; el menú se despliega a pantalla completa */
+  nav { flex-wrap: nowrap; padding: 11px var(--pad); }
+  .nav-links { display: none; }
+  .nav-toggle { display: flex; }
+  .nav-mobile.open { display: flex; }
+  body.menu-abierto { overflow: hidden; }
   section { padding: 64px 0; }
   .split, .split-54, .split-45, .split-32 { grid-template-columns: 1fr; gap: 40px; }
   .pilares-grid { grid-template-columns: 1fr; }
@@ -852,3 +903,56 @@ footer {
 
 /* título que no se corta en pantallas grandes */
 @media (min-width: 901px) { .una-linea { white-space: nowrap; } }
+.grupos-viajaron .atlas-titulo h2 { font-size: clamp(48px, 8vw, 128px); }
+
+/* el avión se ve en toda la página: también en links, botones y carruseles
+   (al arrastrar un carrusel muestra la mano; en los campos del formulario, la barrita de texto) */
+a, button, .btn, [role="button"], label, summary { cursor: url('cursor-avion.svg') 6 7, pointer; }
+input, textarea, select { cursor: text; }
+
+/* Contacto: título de la página más chico */
+.page-hero h2.titulo-chico { font-size: clamp(44px, 6vw, 96px); }
+
+/* ── GRUPOS: portada con 8 fotos que se funden y hacen zoom (como la portada) ── */
+.hero-grupos { min-height: min(70vh, 720px); }
+.hero-grupos .hero-foto { animation: hero-foto-8 48s infinite; background-position: center 70%; }
+.hero-grupos .hero-foto:nth-child(1) { animation-delay: -1s; }
+.hero-grupos .hero-foto:nth-child(2) { animation-delay: 5s; }
+.hero-grupos .hero-foto:nth-child(3) { animation-delay: 11s; }
+.hero-grupos .hero-foto:nth-child(4) { animation-delay: 17s; }
+.hero-grupos .hero-foto:nth-child(5) { animation-delay: 23s; }
+.hero-grupos .hero-foto:nth-child(6) { animation-delay: 29s; }
+.hero-grupos .hero-foto:nth-child(7) { animation-delay: 35s; }
+.hero-grupos .hero-foto:nth-child(8) { animation-delay: 41s; }
+@keyframes hero-foto-8 {
+  0%     { opacity: 0; transform: scale(1); }
+  2.5%   { opacity: 1; }
+  12.5%  { opacity: 1; }
+  15%    { opacity: 0; transform: scale(1.12); }
+  100%   { opacity: 0; transform: scale(1.12); }
+}
+.hero-grupos .etiqueta { color: var(--fondo); }
+.hero-grupos h2 {
+  font-family: var(--titulos);
+  font-weight: 500;
+  font-size: clamp(64px, 10vw, 160px);
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: var(--fondo);
+  margin: 16px 0 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-grupos .hero-foto { animation: none; }
+  .hero-grupos .hero-foto:first-child { opacity: 1; }
+}
+
+/* ── AJUSTES PARA CELULAR ─────────────────────────────── */
+@media (max-width: 900px) {
+  /* Viajes: en el celular la foto va siempre arriba del texto */
+  .viaje-detalle .split > img,
+  .viaje-detalle .split > :has(> img) { order: -1; }
+  /* títulos grandes de los bloques azules: un poco más de aire entre líneas */
+  section.bg-terracota h2 { line-height: 0.98; }
+  /* Atlas: el título ocupa dos líneas, así que el dibujo empieza más abajo */
+  .carrusel-dibujos .dibujo { padding-top: 170px; }
+}

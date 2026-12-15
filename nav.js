@@ -19,10 +19,20 @@
 
   // Mobile toggle
   if (toggle && mobile) {
-    toggle.addEventListener('click', () => {
-      toggle.classList.toggle('open');
-      mobile.classList.toggle('open');
-    });
+    const esIngles = document.documentElement.lang === 'en';
+    function abrir(si) {
+      // el menú se ubica justo debajo de la barra de arriba
+      document.documentElement.style.setProperty('--alto-nav', nav.getBoundingClientRect().bottom + 'px');
+      toggle.classList.toggle('open', si);
+      mobile.classList.toggle('open', si);
+      document.body.classList.toggle('menu-abierto', si);
+      toggle.setAttribute('aria-expanded', si ? 'true' : 'false');
+      toggle.setAttribute('aria-label', si ? (esIngles ? 'Close menu' : 'Cerrar menú') : (esIngles ? 'Open menu' : 'Abrir menú'));
+    }
+    toggle.addEventListener('click', () => abrir(!mobile.classList.contains('open')));
+    mobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => abrir(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') abrir(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 900) abrir(false); });
   }
 
   // Active link
