@@ -9,12 +9,11 @@
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-<body class="nav-light-page">
 
 <nav>
   <a href="index.html" class="nav-logo" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
-    <img src="../ICONOcrema.png" alt="" style="height:48px;width:auto;display:block;">
-    <span>VAIVÉN</span>
+    <img src="../lazos-azul.svg" alt="">
+    <span>Vaivén</span>
   </a>
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
@@ -38,63 +37,60 @@
 </div>
 
 <!-- HERO -->
-<section style="background:var(--azul);padding:80px 0 64px;">
+<section class="page-hero">
   <div class="container-narrow">
     <span class="etiqueta">PROGRAM</span>
-    <h2 style="color:var(--arena-clara);">Travels</h2>
-    <p style="color:#7090b0;max-width:600px;">Four destinations, one way of traveling. Each with its own story, its own team of experts, its own rhythm.</p>
+    <h2>Travels</h2>
+    <p>Four destinations, one way of traveling. Each with its own story, its own team of experts, its own rhythm.</p>
   </div>
 </section>
 
-<section id="portugal" style="padding: 100px 0; background-color: var(--arena-clara);">
-  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 40px;">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+<section id="portugal" class="viaje-detalle">
+  <div class="container">
+    <div class="split" style="align-items:center;">
       
       <div>
-        <span class="hero-kicker" style="margin-bottom: 12px;">Journey 1</span>
-        <h2 style="margin-bottom: 30px; line-height: 1.2;">
+        <span class="etiqueta">Journey 1</span>
+        <h2>
           Portugal<br>
-          <em style="font-family: 'Cormorant Garamond', serif; font-weight: 300; opacity: 0.8;">An Architecture Journey</em>
+          <em>An Architecture Journey</em>
         </h2>
-        <div style="color: var(--azul); opacity: 0.9; line-height: 1.7;">
-          <p style="margin-bottom: 20px;">For architects and architecture lovers. Eleven days across a country rich in history and contemporary work.</p>
-          <p style="margin-bottom: 30px;">A journey curated by experts through Lisbon, Coimbra and Porto, together with the Sociedad Central de Arquitectos, with access to landmark buildings by Álvaro Siza and Eduardo Souto de Moura.</p>
+        <p class="viaje-fecha">May 6–16</p>
+        <div>
+          <p>For architects and architecture lovers. Eleven days across a country rich in history and contemporary work.</p>
+          <p>A journey curated by experts through Lisbon, Coimbra and Porto, together with the Sociedad Central de Arquitectos, with access to landmark buildings by Álvaro Siza and Eduardo Souto de Moura.</p>
         </div>
-        <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
-          <a href="contacto.html" class="btn btn-outline" style="border-color: var(--azul); color: var(--azul);">Request information</a>
-          <a href="../Brochure_Viaje_de_Aquitectura_Portugal_2027.pdf" download class="btn-descarga">Download PDF →</a>
+        <div class="botones">
+          <a href="contacto.html" class="btn btn-terracota">Request information</a>
+          <a href="../Brochure_Viaje_de_Aquitectura_Portugal_2027.pdf" target="_blank" class="btn-descarga">View PDF →</a>
         </div>
       </div>
 
-      <div style="position: relative;">
-        <img src="../Portugalfoto.jpeg" alt="Portugal" 
-             style="width: 100%; height: 550px; object-fit: cover; display: block; filter: grayscale(10%) contrast(105%); border-radius: 2px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
-      </div>
+      <img src="../Portugalfoto.jpeg" alt="Portugal">
 
     </div>
   </div>
 </section>
 
-<!-- DIVISOR -->
-<div style="height:1px;background:var(--arena);margin:0 60px;"></div>
 
 <!-- VIAJE 2 -->
-<section id="brasil">
+<section id="brasil" class="viaje-detalle">
   <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+    <div class="split">
 
       <div>
-        <img src="../Bahiainicio.jpg" alt="Brazil" style="width:100%;height:460px;object-fit:cover;display:block;filter:grayscale(15%);">
+        <img src="../Bahiainicio.jpg" alt="Brazil">
       </div>
 
       <div>
         <span class="etiqueta">Journey 2</span>
         <h2>Brazil<br><em>An Architecture Journey</em></h2>
+        <p class="viaje-fecha">May 28 – June 6</p>
         <p>For architects and architecture lovers. Ten days in Brazil's great metropolises, guided by experts.</p>
         <p>We visit works in São Paulo, Brasília and Rio de Janeiro, where the great names of 20th-century architecture, urbanism and landscape design set the course: Oscar Niemeyer, Lúcio Costa, Roberto Burle Marx, Lina Bo Bardi and Paulo Mendes da Rocha.</p>
-        <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:8px;">
-          <a href="contacto.html" class="btn btn-outline-dark">Request information</a>
-          <a href="../Brochure_Viaje_Aquitectura_a_Brasil_2027.pdf" download class="btn-descarga">Download PDF →</a>
+        <div class="botones">
+          <a href="contacto.html" class="btn btn-terracota">Request information</a>
+          <a href="../Brochure_Viaje_Aquitectura_a_Brasil_2027.pdf" target="_blank" class="btn-descarga">View PDF →</a>
         </div>
       </div>
 
@@ -102,45 +98,39 @@
   </div>
 </section>
 
-<!-- DIVISOR -->
-<div style="height:1px;background:var(--arena);margin:0 60px;"></div>
 
 <!-- VIAJE 3 -->
-<section id="italia">
+<section id="italia" class="viaje-detalle">
   <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
-
-      <div>
-        <!-- Foto pendiente: reemplazar este div por <img src="..." alt="Italy" style="width:100%;height:460px;object-fit:cover;display:block;filter:grayscale(15%);"> -->
-        <div style="width:100%;height:460px;background:var(--arena);"></div>
-      </div>
+    <div class="split">
 
       <div>
         <span class="etiqueta">Journey 3</span>
         <h2>Italy<br><em>A Trip Worthy of the Big Screen</em></h2>
         <p>For film buffs and photography lovers of all ages. Ten days through film sets and unforgettable scenes of Italian cinema, from Rome to Palermo by way of Naples, always alongside local experts.</p>
         <p>Includes a pre-departure lecture series to set the context and make the most of our Journey to Italy.</p>
-        <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:8px;">
-          <a href="contacto.html" class="btn btn-outline-dark">Request information</a>
-          <span class="btn-descarga" style="cursor:default;border-bottom:none;">Coming soon</span>
+        <div class="botones">
+          <a href="contacto.html" class="btn btn-terracota">Request information</a>
+          <span class="estado">Coming soon</span>
         </div>
+      </div>
+
+      <div>
+        <img src="../italia-cinecitta.jpg" alt="Italy">
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- DIVISOR -->
-<div style="height:1px;background:var(--arena);margin:0 60px;"></div>
 
 <!-- VIAJE 4 -->
-<section id="espana">
+<section id="espana" class="viaje-detalle">
   <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+    <div class="split">
 
       <div>
-        <!-- Foto pendiente: reemplazar este div por <img src="..." alt="Spain" style="width:100%;height:460px;object-fit:cover;display:block;filter:grayscale(15%);"> -->
-        <div style="width:100%;height:460px;background:var(--arena);"></div>
+        <img src="../espana-teatro.jpg" alt="Spain">
       </div>
 
       <div>
@@ -148,9 +138,9 @@
         <h2>Spain<br><em>Life Is a Dream</em></h2>
         <p>For theater professionals and performing arts lovers of all ages. Ten days across the stages of Madrid, Seville and Barcelona, with tickets to performances and meetings with the people making theater in Spain today.</p>
         <p>Includes a lecture series led by experts, to set the context and make the most of what today's stage has to offer.</p>
-        <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:8px;">
-          <a href="contacto.html" class="btn btn-outline-dark">Request information</a>
-          <span class="btn-descarga" style="cursor:default;border-bottom:none;">Coming soon</span>
+        <div class="botones">
+          <a href="contacto.html" class="btn btn-terracota">Request information</a>
+          <span class="estado">Coming soon</span>
         </div>
       </div>
 
@@ -158,14 +148,12 @@
   </div>
 </section>
 
-<!-- DIVISOR -->
-<div style="height:1px;background:var(--arena);margin:0 60px;"></div>
 
 <!-- CTA -->
-<section class="bg-terracota" style="text-align:center;padding:72px 0;">
+<section class="bg-terracota">
   <div class="container-narrow">
-    <h2 style="color:var(--arena-clara);">Want to join<br>one of these journeys?</h2>
-    <p style="color:rgba(245,240,232,0.8);max-width:480px;margin:0 auto 36px;">Groups are small and spots are limited. Write to us and we'll tell you everything.</p>
+    <h2>Want to join<br>one of these journeys?</h2>
+    <p>Groups are small and spots are limited. Write to us and we'll tell you everything.</p>
     <a href="contacto.html" class="btn btn-outline">Write to us</a>
   </div>
 </section>
@@ -174,8 +162,8 @@
   <div class="footer-top">
   <div>
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-      <img src="../ICONOcrema.png" alt="" style="height:32px;width:auto;display:block;">
-      <span class="footer-marca" style="margin-bottom:0;">VAIVÉN</span>
+      <img src="../lazos-claro.svg" alt="" style="height:22px;width:auto;display:block;">
+      <span class="footer-marca" style="margin-bottom:0;">Vaivén</span>
     </div>
     <p class="footer-desc">Cultural travels for curious minds<br><br>Buenos Aires, Argentina</p>
   </div>

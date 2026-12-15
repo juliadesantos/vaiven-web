@@ -11,9 +11,8 @@
 <body>
 <nav>
 <a href="index.html" class="nav-logo" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
-  <img src="ICONOcrema.png" alt="" style="height:48px;width:auto;display:block;">
-  <span>VAIVÉN</span>
-</a>
+  <img src="lazos-azul.svg" alt="">
+  <span>Vaivén</span>
 </a>
   <ul class="nav-links">
     <li><a href="index.html">Inicio</a></li>
@@ -36,44 +35,108 @@
   <div class="nav-lang"><span class="lang-actual">ES</span><span class="lang-sep">|</span><a href="en/index.html" hreflang="en" lang="en">EN</a></div>
 </div>
 
-<section class="hero" style="background:var(--azul);">
-  <div class="hero-bg">
-    <div class="slide" style="background-image:url('Cachoeira_Javier\ Escudero.jpeg');"></div>
-    <div class="slide" style="background-image:url('pontevecchio.jpg');"></div>
-    <div class="slide" style="background-image:url('Villa_Medici.jpg');"></div>
+<!-- PORTADA: fotos de fondo (después, video) -->
+<header class="hero-video">
+  <div class="hero-fondo" aria-hidden="true">
+    <div class="hero-foto" style="background-image:url('portada/foto-1.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('portada/foto-2.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('portada/foto-3.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('portada/foto-4.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('portada/foto-5.jpg')"></div>
+    <div class="hero-foto" style="background-image:url('portada/foto-6.jpg')"></div>
   </div>
-  
-  <div class="hero-overlay"></div>
-  
-  <div class="hero-content">
-    <span class="hero-kicker">Viajes y eventos culturales </span>
-    <h1>Viajamos para volver distintos.</h1>
-    <a href="programa.html" class="btn btn-terracota">Ver viajes</a>
-    &nbsp;&nbsp;
-    <a href="nosotros.html" class="btn btn-outline">Quiénes somos</a>
+  <div class="hero-contenido">
+    <span class="hero-kicker">Viajes y eventos culturales</span>
+    <p class="wordmark" aria-hidden="true">vaivén</p>
+    <div class="home-hero-pie">
+      <h1>Viajamos para volver distintos.</h1>
+      <div class="botones">
+      <a href="programa.html" class="btn btn-terracota">Ver viajes</a>
+      <a href="nosotros.html" class="btn btn-outline-dark">Quiénes somos</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<!-- PROPUESTA -->
+<section class="propuesta">
+  <div class="container">
+    <span class="etiqueta">Nuestra propuesta</span>
+    <h2>Para quienes la cultura no sólo se estudia, sino también se vive.</h2>
+    <p style="max-width:860px;">VAIVÉN propone otra manera de viajar, con expertos locales que nos sumergen en la historia,
+      el arte, la lengua y la vida en otras partes del mundo. Viajes en grupo, alrededor de un tema y
+      para un público curioso por conocer lugares que le son familiares y desconocidos a la vez.</p>
+    <p style="max-width:860px;">La conversación nos lleva de un lugar a otro. Nuestros viajeros son de todas las edades y de muchas partes del país.
+    <br>Y además, llevan un diario de viaje.</p>
+    <div class="cita">"El viaje no termina cuando volvés.<br>Termina cuando lo contás."</div>
+    <div class="botones" style="margin-top:32px;"><a href="programa.html" class="btn btn-outline-dark">Conocer más</a></div>
   </div>
 </section>
 
-<!-- PROPUESTA -->
+<!-- VIAJES -->
 <section>
-  <div class="container-narrow">
-    <span class="etiqueta">Nuestra propuesta</span>
-    <h2>Para quienes la cultura no sólo se estudia, sino también se vive.</h2>
-    <p>VAIVÉN propone otra manera de viajar, con expertos locales que nos sumergen en la historia,
-      el arte, la lengua y la vida en otras partes del mundo. Viajes en grupo, alrededor de un tema y
-      para un público curioso por conocer lugares que le son familiares y desconocidos a la vez.</p>
-    <p>La conversación nos lleva de un lugar a otro. Nuestros viajeros son de todas las edades y de muchas partes del país.
-    <br>Y además, llevan un diario de viaje.</p>
-    <div class="cita">"El viaje no termina cuando volvés.<br>Termina cuando lo contás."</div>
-    <a href="programa.html" class="btn btn-outline-dark">Conocer más</a>
+  <div class="container">
+    <span class="etiqueta">Programa</span>
+    <div class="programa-cabecera">
+      <h2>Muchos destinos</h2>
+      <p>Cada viaje tiene su hilo narrativo, sus expertos, su ritmo. Todos con el sello VAIVÉN: grupo pequeño, gran conversación.</p>
+    </div>
+  </div>
+  <div class="carrusel" id="carrusel-viajes" data-carrusel>
+    <div class="carrusel-pista" tabindex="0">
+      <article class="panel panel-azul" aria-label="Portugal">
+        <div class="panel-foto"><img src="Portugalfoto.jpeg" alt="" draggable="false"></div>
+        <div class="panel-texto">
+          <p class="panel-pais"><a href="programa.html#portugal" draggable="false">Portugal</a></p>
+          <p class="panel-fecha">6–16 de mayo</p>
+          <h3>Viaje de arquitectura</h3>
+          <p>Uno de los países con mayor densidad de arquitectura por kilómetro cuadrado del mundo.</p>
+          <div class="accion"><a class="btn-descarga" href="Brochure_Viaje_de_Aquitectura_Portugal_2027.pdf" target="_blank">Visualizar PDF →</a></div>
+        </div>
+      </article>
+      <article class="panel panel-verde" aria-label="Brasil">
+        <div class="panel-foto"><img src="Bahiainicio.jpg" alt="" draggable="false"></div>
+        <div class="panel-texto">
+          <p class="panel-pais"><a href="programa.html#brasil" draggable="false">Brasil</a></p>
+          <p class="panel-fecha">28 de mayo – 6 de junio</p>
+          <h3>Viaje de arquitectura</h3>
+          <p>Una inmersión en las grandes metrópolis brasileñas de la mano de expertos.</p>
+          <div class="accion"><a class="btn-descarga" href="Brochure_Viaje_Aquitectura_a_Brasil_2027.pdf" target="_blank">Visualizar PDF →</a></div>
+        </div>
+      </article>
+      <article class="panel panel-tinta" aria-label="Italia">
+        <div class="panel-foto"><img src="italia-cinecitta.jpg" alt="" draggable="false"></div>
+        <div class="panel-texto">
+          <p class="panel-pais"><a href="programa.html#italia" draggable="false">Italia</a></p>
+          <h3>Un viaje de película</h3>
+          <p>Escenas inolvidables del cine italiano, de Roma a Palermo pasando por Nápoles.</p>
+          <div class="accion"><span class="estado">Próximamente</span></div>
+        </div>
+      </article>
+      <article class="panel panel-bordo" aria-label="España">
+        <div class="panel-foto"><img src="espana-teatro.jpg" alt="" draggable="false"></div>
+        <div class="panel-texto">
+          <p class="panel-pais"><a href="programa.html#espana" draggable="false">España</a></p>
+          <h3>La vida es sueño</h3>
+          <p>Teatro y música en primera fila: Madrid, Sevilla y Barcelona.</p>
+          <div class="accion"><span class="estado">Próximamente</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="carrusel-puntos">
+      <button type="button" aria-label="Portugal"></button>
+      <button type="button" aria-label="Brasil"></button>
+      <button type="button" aria-label="Italia"></button>
+      <button type="button" aria-label="España"></button>
+    </div>
   </div>
 </section>
 
 <!-- PILARES -->
-<section class="bg-azul">
+<section>
   <div class="container">
     <span class="etiqueta">Cómo viajamos</span>
-    <h2 style="color:var(--arena-clara);">Tres pilares que <em>nos definen</em></h2>
+    <h2>Tres principios que <em>nos definen</em></h2>
     <div class="pilares-grid">
       <div class="pilar">
         <div class="pilar-num">1</div>
@@ -88,84 +151,17 @@
       <div class="pilar">
         <div class="pilar-num">3</div>
         <h3>Taller VAIVÉN</h3>
-        <p> A la vuelta, el viaje continúa. Con un taller para contar tu historia en el formato que elijas: escritura, fotografía, dibujo, video. </p>
+        <p>A la vuelta, el viaje continúa. Con un taller para contar tu historia en el formato que elijas: escritura, fotografía, dibujo, video.</p>
       </div>
     </div>
   </div>
 </section>
-
-<!-- VIAJES DESTACADOS -->
-<section class="bg-arena">
-  <div class="container">
-    <span class="etiqueta">Programa</span>
-    <h2>Muchos destinos, <em>una manera de viajar</em></h2>
-    <p style="max-width:580px;">Cada viaje tiene su hilo narrativo, sus expertos, su ritmo. Todos con el sello VAIVÉN: grupo pequeño, gran conversación.</p>
-    <div class="viajes-home">
-
-      <div href="programa.html#portugal" class="viaje-card">
-        <img src="Portugalfoto.jpeg" alt="Portugal">
-        <div class="viaje-card-body">
-          <p class="viaje-pais">Portugal</p>
-          <h3>Viaje de arquitectura</h3>
-          <p>Uno de los países con mayor densidad de arquitectura por kilómetro cuadrado del mundo.</p>
-          <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
-            <span class="btn-descarga" onclick="event.preventDefault();event.stopPropagation();window.open('Brochure_Viaje_de_Aquitectura_Portugal_2027.pdf')">Descargar PDF →</span>
-          </div>
-        </div>
-      </div>
-
-      <div href="programa.html#brasil" class="viaje-card">
-        <img src="Bahiainicio.jpg" alt="Brasil Bahia">
-        <div class="viaje-card-body">
-          <p class="viaje-pais">Brasil</p>
-          <h3>Viaje de arquitectura</h3>
-          <p>Una inmersión en las grandes metrópolis brasileñas de la mano de expertos.</p>
-          <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
-            <span class="btn-descarga" onclick="event.preventDefault();event.stopPropagation();window.open('Brochure_Viaje_Aquitectura_a_Brasil_2027.pdf')">Descargar PDF →</span>
-          </div>
-        </div>
-      </div>
-
-      <div href="programa.html#italia" class="viaje-card">
-        <img src="espanamarruecos.jpg" alt="España y Marruecos">
-        <div class="viaje-card-body">
-          <p class="viaje-pais">Italia</p>
-          <h3>Un viaje de película</h3>
-          <p>Escenas inolvidables del cine italiano, de Roma a Palermo pasando por Nápoles.</p>
-          <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
-            <span class="viaje-pais" style="margin:0;">Próximamente</span>
-          </div>
-        </div>
-      </div>
-
-      <div href="programa.html#espana" class="viaje-card">
-        <div class="viaje-card-img-vacia"></div>
-        <div class="viaje-card-body">
-          <p class="viaje-pais">España</p>
-          <h3>La vida es sueño</h3>
-          <p>Teatro y música en primera fila: Madrid, Sevilla y Barcelona.</p>
-          <div style="display:flex;gap:16px;align-items:center;margin-top:16px;">
-            <span class="viaje-pais" style="margin:0;">Próximamente</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- STATS -->
-<div class="stats-row">
-  <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Años de experiencia</span></div>
-  <div class="stat"><span class="stat-num">5.000</span><span class="stat-label">Viajeros acompañados</span></div>
-  <div class="stat"><span class="stat-num">15</span><span class="stat-label">Personas por grupo</span></div>
-</div>
 
 <!-- CTA -->
-<section class="bg-terracota" style="text-align:center;">
+<section class="bg-terracota">
   <div class="container-narrow">
-    <h2 style="color:var(--arena-clara);font-size:clamp(32px,5vw,56px);">¿Venís a ver<br>lo que no se ve?</h2>
-    <p style="color:rgba(245,240,232,0.8);font-size:18px;max-width:500px;margin:0 auto 40px;">Grupos reducidos. Expertos locales. Una historia que contar cuando volvés.</p>
+    <h2>¿Venís a ver<br>lo que no se ve?</h2>
+    <p>Grupos reducidos. Expertos locales. Una historia que contar cuando volvés.</p>
     <a href="contacto.html" class="btn btn-outline">Escribinos</a>
   </div>
 </section>
@@ -174,8 +170,8 @@
   <div class="footer-top">
   <div>
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-      <img src="ICONOcrema.png" alt="" style="height:32px;width:auto;display:block;">
-      <span class="footer-marca" style="margin-bottom:0;">VAIVÉN</span>
+      <img src="lazos-claro.svg" alt="" style="height:22px;width:auto;display:block;">
+      <span class="footer-marca" style="margin-bottom:0;">Vaivén</span>
     </div>
     <p class="footer-desc">Viajes culturales para mentes curiosas<br><br>Buenos Aires, Argentina</p>
   </div>
@@ -213,6 +209,7 @@
   </div>
 </footer>
 <script src="nav.js"></script>
+<script src="carrusel.js"></script>
 <footer class="footer-contacto">
   <div class="footer-inner">
     <p class="footer-texto">¿Querés más información sobre nuestros viajes?</p>
