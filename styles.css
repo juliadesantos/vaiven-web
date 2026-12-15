@@ -948,9 +948,9 @@ input, textarea, select { cursor: text; }
 
 /* ── AJUSTES PARA CELULAR ─────────────────────────────── */
 @media (max-width: 900px) {
-  /* Viajes: en el celular la foto va siempre arriba del texto */
-  .viaje-detalle .split > img,
-  .viaje-detalle .split > :has(> img) { order: -1; }
+  /* en el celular la foto va siempre arriba del texto (Viajes, Quiénes somos, etc.) */
+  .split > img,
+  .split > :has(> img) { order: -1; }
   /* títulos grandes de los bloques azules: un poco más de aire entre líneas */
   section.bg-terracota h2 { line-height: 0.98; }
   /* Atlas: el título ocupa dos líneas, así que el dibujo empieza más abajo */
