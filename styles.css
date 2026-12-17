@@ -629,7 +629,7 @@ section.dibujos { padding: 0; border-top: none; position: relative; }
 /* ── TESTIMONIOS (portada): burbujas de chat ─────────── */
 .testimonios-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 16px;
   align-items: stretch;
@@ -654,7 +654,7 @@ section.dibujos { padding: 0; border-top: none; position: relative; }
 .testimonio blockquote { margin: 0; font-size: 17px; line-height: 1.45; flex: 1; }
 .testimonio figcaption { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--azul); }
 .testimonio:nth-child(even) figcaption { color: var(--azul-claro); }
-@media (max-width: 1200px) { .testimonios-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) { .testimonios-grid { grid-template-columns: 1fr; } }
 @media (max-width: 700px) {
   .testimonios-grid { grid-template-columns: 1fr; gap: 16px; }
   .testimonio { padding: 22px 24px; }
