@@ -970,3 +970,7 @@ input, textarea, select { cursor: text; }
 @media (prefers-reduced-motion: reduce) {
   .hero-fondo[data-videos] video { display: none; }
 }
+
+/* Quiénes somos: la foto vertical de Octavio, un poco más chica */
+.split img.foto-octavio { width: auto; max-width: 100%; max-height: 640px; justify-self: center; }
+@media (max-width: 900px) { .split img.foto-octavio { max-height: 520px; } }
