@@ -1021,3 +1021,19 @@ input, textarea, select { cursor: text; }
   /* celular: la portada con videos es más baja, así no ocupa toda la pantalla */
   .hero-video:not(.hero-grupos) { min-height: 68vh; min-height: 68svh; }
 }
+
+/* ── VIAJES: el mapa de destinos detrás del título ── */
+.page-hero.hero-mapa { position: relative; overflow: hidden; background: #F5F4EF; min-height: 560px; display: flex; align-items: center; }
+.hero-mapa .mapa-video {
+  position: absolute; top: 0; right: 0;
+  width: auto; height: 100%; max-height: none;
+  aspect-ratio: 16 / 9; object-fit: contain;
+}
+.hero-mapa .container-narrow { position: relative; z-index: 1; width: 100%; }
+.hero-mapa p { max-width: 440px; }
+@media (max-width: 700px) {
+  /* celular: el mapa arriba, con zoom en los destinos, y el texto debajo */
+  .page-hero.hero-mapa { display: block; min-height: 0; padding-top: 0; }
+  .hero-mapa .mapa-video { position: static; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 37% 60%; }
+  .hero-mapa .container-narrow { margin-top: -40px; }
+}
