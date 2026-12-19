@@ -974,3 +974,39 @@ input, textarea, select { cursor: text; }
 /* Quiénes somos: la foto vertical de Octavio, un poco más chica */
 .split img.foto-octavio { width: auto; max-width: 100%; max-height: 640px; justify-self: center; }
 @media (max-width: 900px) { .split img.foto-octavio { max-height: 520px; } }
+
+/* ── MAPA DE DESTINOS (portada, abajo de los comentarios) ── */
+/* el fondo es el mismo tono crema del video, así no se ven los bordes */
+section.mapa-destinos { background: #F3F2EC; padding: 0; }
+.mapa-video { display: block; width: 100%; max-width: 1600px; margin: 0 auto; height: auto; aspect-ratio: 16 / 9; }
+
+/* ── FLECHAS DEL CARRUSEL (además de los puntitos) ── */
+/* sutiles: círculo crema translúcido, sin borde, con una flecha fina */
+.carrusel-flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 40px; height: 40px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(247, 245, 240, 0.55);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  color: var(--tinta);
+  display: flex; align-items: center; justify-content: center;
+  padding: 0;
+  opacity: 0.75;
+  cursor: url('cursor-avion.svg') 6 7, pointer;
+  transition: opacity 0.2s, background 0.2s;
+}
+.carrusel-flecha:hover { opacity: 1; background: rgba(247, 245, 240, 0.9); }
+.carrusel-flecha:focus-visible { opacity: 1; outline: 2px solid var(--resaltado); outline-offset: 2px; }
+.carrusel-flecha-anterior { left: 12px; }
+.carrusel-flecha-siguiente { right: 44px; }   /* deja lugar a los puntitos de la derecha */
+@media (max-width: 900px) {
+  /* en el celular van abajo, a los costados de los puntitos, sin círculo */
+  .carrusel-flecha { top: auto; bottom: 7px; transform: none; width: 36px; height: 36px; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; opacity: 0.6; }
+  .carrusel-flecha-anterior { left: var(--pad); }
+  .carrusel-flecha-siguiente { right: var(--pad); }
+}

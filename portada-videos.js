@@ -53,3 +53,23 @@
     else mostrar();
   });
 })();
+
+// ── Mapa de destinos: se reproduce una vez cuando entra en pantalla y queda en el último cuadro ──
+(function () {
+  const mapa = document.querySelector('.mapa-video');
+  if (!mapa || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; // queda el mapa completo (poster)
+  // mientras no se reprodujo, se ve el mapa vacío (primer cuadro) en vez del final
+  mapa.removeAttribute('poster');
+  mapa.preload = 'auto';
+  const obs = new IntersectionObserver(entradas => {
+    entradas.forEach(e => {
+      if (e.isIntersecting && e.intersectionRatio > 0.5) {
+        // si el navegador no deja reproducirlo (ej. ahorro de batería), muestra el mapa terminado
+        const p = mapa.play(); if (p) p.catch(() => { mapa.currentTime = mapa.duration || 5.9; });
+        obs.disconnect();
+      }
+    });
+  }, { threshold: [0.5] });
+  obs.observe(mapa);
+})();

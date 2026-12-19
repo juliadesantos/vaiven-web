@@ -28,6 +28,19 @@
 
     puntos.forEach(function (b, i) { b.addEventListener('click', function () { ir(i); }); });
 
+    // Flechas para pasar al anterior / siguiente (se agregan solas a cada carrusel)
+    var ingles = document.documentElement.lang === 'en';
+    [['anterior', -1, ingles ? 'Previous' : 'Anterior', '←'], ['siguiente', 1, ingles ? 'Next' : 'Siguiente', '→']].forEach(function (f) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'carrusel-flecha carrusel-flecha-' + f[0];
+      b.setAttribute('aria-label', f[2]);
+      // flecha fina dibujada (chevron)
+      b.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="' + (f[1] < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>';
+      b.addEventListener('click', function () { pausado = true; ir(actual + f[1]); });
+      raiz.appendChild(b);
+    });
+
     // Arrastrar con el mouse (en el celular el navegador ya lo hace con el dedo)
     var arrastrando = false, inicioX = 0, inicioScroll = 0, movio = false;
     pista.addEventListener('pointerdown', function (e) {
