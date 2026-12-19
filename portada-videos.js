@@ -54,7 +54,7 @@
   });
 })();
 
-// ── Mapa de destinos: se reproduce una vez cuando entra en pantalla y queda en el último cuadro ──
+// ── Mapa de destinos (último panel del carrusel): se dibuja cada vez que se llega a él ──
 (function () {
   const mapa = document.querySelector('.mapa-video');
   if (!mapa || !('IntersectionObserver' in window)) return;
@@ -62,14 +62,16 @@
   // mientras no se reprodujo, se ve el mapa vacío (primer cuadro) en vez del final
   mapa.removeAttribute('poster');
   mapa.preload = 'auto';
-  const obs = new IntersectionObserver(entradas => {
+  let visible = false;
+  new IntersectionObserver(entradas => {
     entradas.forEach(e => {
-      if (e.isIntersecting && e.intersectionRatio > 0.5) {
+      const ahora = e.isIntersecting && e.intersectionRatio > 0.6;
+      if (ahora && !visible) {
+        mapa.currentTime = 0;
         // si el navegador no deja reproducirlo (ej. ahorro de batería), muestra el mapa terminado
         const p = mapa.play(); if (p) p.catch(() => { mapa.currentTime = mapa.duration || 5.9; });
-        obs.disconnect();
       }
+      visible = ahora;
     });
-  }, { threshold: [0.5] });
-  obs.observe(mapa);
+  }, { threshold: [0, 0.6] }).observe(mapa);
 })();
