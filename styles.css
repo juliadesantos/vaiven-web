@@ -1010,3 +1010,11 @@ section.mapa-destinos { background: #F3F2EC; padding: 0; }
   .carrusel-flecha-anterior { left: var(--pad); }
   .carrusel-flecha-siguiente { right: var(--pad); }
 }
+@media (max-width: 700px) {
+  /* celular: zoom sobre Sudamérica y Europa (los destinos), aunque se corten otros continentes */
+  .mapa-video { aspect-ratio: 4 / 5; object-fit: cover; object-position: 37% 50%; }
+}
+@media (max-width: 700px) {
+  /* celular: la portada con videos es más baja, así no ocupa toda la pantalla */
+  .hero-video:not(.hero-grupos) { min-height: 68vh; min-height: 68svh; }
+}
